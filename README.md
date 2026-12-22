@@ -14,3 +14,7 @@ An Android app to search and download torrents and books. 64-bit Android phones 
 ## Installing
 
 Open the downloaded file on your phone. The first time, Android asks you to allow installs from your browser; allow it, then install.
+
+---
+
+<sub>Built with [crankbuild.com](https://crankbuild.com)</sub>
