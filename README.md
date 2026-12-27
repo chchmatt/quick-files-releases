@@ -2,10 +2,10 @@
 
 An Android app to search and download torrents and books. 64-bit Android phones only.
 
-## Latest release: 0.15.23
+## Latest release: 2.0.2
 
 - Date: 2026-12-27
-- APK size: 92.1 MB
+- APK size: 92.4 MB
 
 **[Download the APK](https://github.com/chchmatt/quick-files-releases/releases/latest/download/app-release.apk)**
 
